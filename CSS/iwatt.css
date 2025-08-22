@@ -17,6 +17,8 @@ nav{
     justify-content: space-between;
     width: 90%;
     margin: auto;
+    padding: 0.8rem 1.2rem;
+
 }
 html, body{
     font-family: "lexend", sans-serif;
@@ -401,7 +403,7 @@ footer a{
 }
 
 @media screen and (max-width:768px) {
-    .menu{
+.menu{
         display: block;
     }
 
@@ -453,8 +455,8 @@ footer a{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;  
 }
-
 }
+
         /* .logo-box{
             float: left;
         }
